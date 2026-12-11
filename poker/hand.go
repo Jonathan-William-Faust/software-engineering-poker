@@ -30,7 +30,6 @@ func (c HandCategory) String() string {
 type HandValue struct {
 	Category    HandCategory
 	Tiebreakers [5]int
-	Tiebreak    [5]int
 }
 
 func (h HandValue) String() string {
@@ -45,7 +44,6 @@ func makeHandValue(category HandCategory, ranks ...int) HandValue {
 			break
 		}
 		value.Tiebreakers[i] = rank
-		value.Tiebreak[i] = rank
 	}
 	return value
 }

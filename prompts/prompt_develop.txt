@@ -1,0 +1,3 @@
+Der Prompt in prompt.md wurde zusammen mit Chat GPT entwickelt. 
+Der Chatverlauf ist über den folgenden Link abrufbar:
+https://chatgpt.com/share/6b11b657-9380-83eb-9110-1ca836cf3e8f
